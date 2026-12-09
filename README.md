@@ -10,6 +10,7 @@ Command-line helpdesk queue built in Python without external libraries.
 ## Run it
 ```bash
 python helpdesk_queue.py
+```
 
 ## Known limit
 Waiting queues live in memory, so unresolved tickets clear when you exit.
