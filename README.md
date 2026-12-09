@@ -8,7 +8,8 @@ Command-line helpdesk queue built in Python without external libraries.
 - Saves resolved tickets to `resolved_tickets.txt`
 
 ## Run it
-```python helpdesk_queue.py```
+```bash
+python helpdesk_queue.py
 
 ## Known limit
 Waiting queues live in memory, so unresolved tickets clear when you exit.
